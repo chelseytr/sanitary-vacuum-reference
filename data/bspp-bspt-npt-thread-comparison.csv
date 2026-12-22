@@ -1,0 +1,10 @@
+nominal_size_in,bsp_tpi,npt_tpi,bsp_angle_deg,npt_angle_deg,same_tpi_trap,compatibility_note
+1/8,28,27,55,60,No,Different TPI and angle; incompatible
+1/4,19,18,55,60,No,Different TPI and angle; incompatible
+3/8,19,18,55,60,No,Different TPI and angle; incompatible
+1/2,14,14,55,60,YES - 14 TPI TRAP,Same 14 TPI but 55 deg rounded BSP (ISO 228-1 / ISO 7-1 / KS B 0222 MOD PT cue) vs 60 deg flat NPT (ASME B1.20.1); NEVER MIX
+3/4,14,14,55,60,YES - 14 TPI TRAP,Same 14 TPI but 55 deg rounded BSP vs 60 deg flat NPT; NEVER MIX (galling and spiral leak path)
+1,11,11.5,55,60,No,Different TPI and angle; incompatible
+1-1/4,11,11.5,55,60,No,Different TPI and angle; incompatible
+1-1/2,11,11.5,55,60,No,Different TPI and angle; incompatible
+2,11,11.5,55,60,No,Different TPI and angle; incompatible

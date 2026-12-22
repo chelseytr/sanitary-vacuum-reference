@@ -1,0 +1,10 @@
+nominal_size_in,tube_od_mm,ferrule_flange_od_mm,approx_gasket_id_mm,shared_flange_warning,typical_clamp_size
+1/2,12.7,25.2,9.5,Shared 25.2 mm flange with 3/4 in (gasket ID NOT interchangeable),1/2-3/4 in (25.2 mm)
+3/4,19.05,25.2,15.8,Shared 25.2 mm flange with 1/2 in (gasket ID NOT interchangeable),1/2-3/4 in (25.2 mm)
+1,25.4,50.5,22.1,Shared 50.5 mm flange with 1.5 in (gasket ID NOT interchangeable),1-1.5 in (50.5 mm)
+1.5,38.1,50.5,34.8,Shared 50.5 mm flange with 1 in (gasket ID NOT interchangeable),1-1.5 in (50.5 mm)
+2,50.8,64.0,47.5,Dedicated 64.0 mm flange,2 in (64.0 mm)
+2.5,63.5,77.5,60.2,Dedicated 77.5 mm flange,2.5 in (77.5 mm)
+3,76.2,91.0,72.9,Dedicated 91.0 mm flange,3 in (91.0 mm)
+4,101.6,119.0,97.4,Dedicated 119.0 mm flange (verify ASME BPE Type-B vs DIN 32676),4 in (119.0 mm)
+6,152.4,167.0,146.9,Dedicated 167.0 mm flange,6 in (167.0 mm)

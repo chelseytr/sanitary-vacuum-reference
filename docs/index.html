@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chelsey Stainless Sanitary, Thread &amp; Vacuum Flange Engineering Reference</title>
+  <meta name="description" content="Open engineering dimension and compatibility reference tables (SS304 / SS316L) for Tri-Clamp 50.5 mm ferrules, BSPP/BSPT/NPT 14 TPI threads, DIN 32676/11851, SMS/RJT/IDF unions, and KF/ISO/CF vacuum flanges." />
+  <style>
+    :root { --navy: #0b1f3a; --blue: #1d4ed8; --slate: #334155; --muted: #64748b; --line: #cbd5e1; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #0f172a; background: var(--bg); line-height: 1.6; }
+    header { background: linear-gradient(135deg, #0b1f3a 0%, #15365e 100%); color: #fff; padding: 40px 20px; border-bottom: 4px solid var(--blue); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+    header h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.25; }
+    header p { margin: 0 0 18px; color: #dbeafe; max-width: 760px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 9px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 14px; }
+    .btn-primary { background: #2563eb; color: #fff; }
+    .btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    main { padding: 32px 0 48px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 22px 24px; margin-bottom: 22px; }
+    h2 { margin: 0 0 12px; font-size: 20px; color: var(--navy); border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 10px 0 12px; }
+    th { background: var(--navy); color: #fff; text-align: left; padding: 9px 10px; }
+    td { padding: 8px 10px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    .note { background: #eff6ff; border-left: 4px solid var(--blue); padding: 11px 14px; border-radius: 6px; font-size: 14px; color: #1e3a5f; margin-top: 10px; }
+    .warn { background: #fef2f2; border-left: 4px solid #dc2626; padding: 11px 14px; border-radius: 6px; font-size: 14px; color: #7f1d1d; margin-top: 10px; }
+    a { color: var(--blue); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Stainless Steel Sanitary, Pipe Thread &amp; Vacuum Flange Reference</h1>
+      <p>Open engineering dimension tables (SS304 / EN 1.4301 &amp; SS316L / EN 1.4404) maintained by <strong>Chelsey (Wenzhou Chengxi Trading Co., Ltd.)</strong> for sanitary process, brewery, biopharma, vacuum, and data center liquid cooling engineers.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://chelseytr.com/en/resources/downloads">Free A4 Engineering PDFs &amp; Catalogs</a>
+        <a class="btn btn-ghost" href="https://chelseytr.com/en/resources/knowledge/bsp-npt-threads">Interactive Thread Lookup Tool</a>
+        <a class="btn btn-ghost" href="https://github.com/chelseytr/sanitary-vacuum-reference">Download CSV Datasets on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>1. Tri-Clamp Shared Flange Sizes (25.2 mm &amp; 50.5 mm Trap)</h2>
+      <table>
+        <thead><tr><th>Nominal Size</th><th>Tube OD</th><th>Ferrule Flange OD</th><th>Approx. Gasket ID</th><th>Shop-Floor Note</th></tr></thead>
+        <tbody>
+          <tr><td><strong>1/2" / 3/4"</strong></td><td>12.7 / 19.05 mm</td><td><strong>25.2 mm (shared)</strong></td><td>~9.5 / ~15.8 mm</td><td>Same clamp, different gasket IDs</td></tr>
+          <tr><td><strong>1"</strong></td><td>25.4 mm</td><td><strong>50.5 mm (shared)</strong></td><td>~22.1 mm</td><td>Never install a 1.5" gasket on a 1" ferrule (CIP dead-leg step)</td></tr>
+          <tr><td><strong>1.5"</strong></td><td>38.1 mm</td><td><strong>50.5 mm (shared)</strong></td><td>~34.8 mm</td><td>Never install a 1" gasket on a 1.5" ferrule (flow obstruction)</td></tr>
+          <tr><td><strong>2"</strong></td><td>50.8 mm</td><td>64.0 mm</td><td>~47.5 mm</td><td>Dedicated flange size</td></tr>
+          <tr><td><strong>4"</strong></td><td>101.6 mm</td><td>119.0 mm</td><td>~97.4 mm</td><td>Verify ASME BPE Type-B vs DIN 32676 series</td></tr>
+        </tbody>
+      </table>
+      <div class="note">Full guide &amp; printable A4 chart: <a href="https://chelseytr.com/en/resources/blog/tri-clamp-size-guide">Tri-Clamp Size Guide</a> · <a href="https://chelseytr.com/downloads/specs/chelsey-tri-clamp-size-and-gasket-spec-sheet.pdf">Download A4 PDF</a> · <a href="https://chelseytr.com/en/products/fittings/sanitary-clamp-fittings">Sanitary Clamp Fittings</a></div>
+    </section>
+
+    <section class="card">
+      <h2>2. BSPP (G) vs BSPT (PT) vs NPT (14 TPI Trap on 1/2" &amp; 3/4")</h2>
+      <table>
+        <thead><tr><th>Standard</th><th>Angle &amp; Profile</th><th>Taper</th><th>Sealing Method</th><th>1/2" &amp; 3/4" Pitch</th></tr></thead>
+        <tbody>
+          <tr><td><strong>BSPP (G · ISO 228-1)</strong></td><td>55° rounded</td><td>Parallel</td><td>O-ring or bonded washer</td><td>14 TPI</td></tr>
+          <tr><td><strong>BSPT (R/Rc · ISO 7-1 / KS B 0222 MOD PT cue)</strong></td><td>55° rounded</td><td>1:16 taper</td><td>Thread flank + sealant</td><td>14 TPI</td></tr>
+          <tr><td><strong>NPT (ASME B1.20.1)</strong></td><td><strong>60° flat</strong></td><td>1:16 taper</td><td>Thread flank + sealant</td><td>14 TPI</td></tr>
+        </tbody>
+      </table>
+      <div class="warn"><strong>Do not mix 1/2" or 3/4" BSP and NPT:</strong> Both measure 14 TPI and start ~3 turns by hand, but 55° vs 60° crest mismatch triggers stainless galling and leaves a helical leak path.</div>
+      <div class="note">Lookup tool &amp; chart: <a href="https://chelseytr.com/en/resources/knowledge/bsp-npt-threads">BSP/NPT Reference</a> · <a href="https://chelseytr.com/downloads/specs/chelsey-bspp-bspt-pt-vs-npt-thread-identification-spec-sheet.pdf">Download A4 PDF</a> · <a href="https://chelseytr.com/en/products/fittings/threaded-fittings">Threaded Fittings</a></div>
+    </section>
+
+    <section class="card">
+      <h2>3. European &amp; International Sanitary Unions (DIN / SMS / RJT / BSM / IDF)</h2>
+      <table>
+        <thead><tr><th>Standard</th><th>Thread Profile</th><th>Seal Geometry</th><th>Critical Distinction</th></tr></thead>
+        <tbody>
+          <tr><td><strong>DIN 11851</strong></td><td>DIN 405 Rd (round)</td><td>Conical seat + D-ring / molded seal</td><td>Distinct from DIN 32676 clamps &amp; DIN 11864-2 aseptic flanges</td></tr>
+          <tr><td><strong>SMS 1145</strong></td><td>DIN 405 Rd (round)</td><td>Flat face + square-section seal</td><td>Shorter pitch/dimensions than DIN 11851</td></tr>
+          <tr><td><strong>RJT / BSM (BS 4825-5)</strong></td><td>Whitworth coarse (NOT ACME)</td><td>RJT O-ring vs BSM stepped seal</td><td>Flat-Face CIP is an independent flat-to-flat union type</td></tr>
+          <tr><td><strong>IDF (ISO 2853)</strong></td><td>ISO 2853 ACME trapezoidal</td><td>Flush T-shaped CIP seal</td><td>Not interchangeable with DIN 405 Rd or Whitworth</td></tr>
+        </tbody>
+      </table>
+      <div class="note">Full references: <a href="https://chelseytr.com/en/resources/knowledge/din-11851">DIN 11851</a> · <a href="https://chelseytr.com/en/resources/knowledge/din-32676">DIN 32676 (2025-09)</a> · <a href="https://chelseytr.com/en/resources/knowledge/sms-idf-unions">SMS / RJT / IDF</a> · <a href="https://chelseytr.com/downloads/specs/chelsey-din-32676-din-11851-sanitary-reference-spec-sheet.pdf">DIN A4 PDF</a></div>
+    </section>
+
+    <section class="card">
+      <h2>4. Vacuum Flanges: KF / NW, ISO-K vs ISO-F &amp; CF ConFlat</h2>
+      <table>
+        <thead><tr><th>Series</th><th>Key Sizes &amp; Flange OD</th><th>Fastening</th><th>Sealing</th></tr></thead>
+        <tbody>
+          <tr><td><strong>KF / NW</strong></td><td>KF10/KF16 share 30.0 mm · KF25 40.0 mm · KF40 55.0 mm</td><td>Single-pin 15° clamp (never mix with 20° Tri-Clamp)</td><td>Centering ring + O-ring</td></tr>
+          <tr><td><strong>ISO-K</strong></td><td>ISO 63 (95 mm) · ISO 100 (130 mm) · ISO 160 (180 mm)</td><td>Double claw clamps (multi-point cross-tighten)</td><td>Centering ring + O-ring</td></tr>
+          <tr><td><strong>ISO-F</strong></td><td>ISO 63 (130 mm) · ISO 100 (165 mm) · ISO 160 (225 mm)</td><td>Through bolts (mates to ISO-K via single claw clamps)</td><td>Centering ring + O-ring</td></tr>
+          <tr><td><strong>CF ConFlat</strong></td><td>CF16 (34 mm) · CF40 (70 mm) · CF63 (114 mm)</td><td>Bolted knife-edge flange</td><td>OFHC copper metal gasket (UHV)</td></tr>
+        </tbody>
+      </table>
+      <div class="note">Full vacuum resources: <a href="https://chelseytr.com/en/resources/blog/kf-iso-cf-vacuum-fittings-selection-guide">KF / ISO / CF Guide</a> · <a href="https://chelseytr.com/downloads/specs/chelsey-kf-iso-cf-vacuum-flange-dimensions-spec-sheet.pdf">Vacuum Flange A4 PDF</a> · <a href="https://chelseytr.com/en/products/vacuum-components">Vacuum Components</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Published under CC BY 4.0 by <a href="https://chelseytr.com/en">Chelsey (Wenzhou Chengxi Trading Co., Ltd.)</a>. Material test certificates (EN 10204 3.1 MTC) and dimensional inspection records are verified and confirmed per selected part number and order prior to production.
+    </div>
+  </footer>
+</body>
+</html>

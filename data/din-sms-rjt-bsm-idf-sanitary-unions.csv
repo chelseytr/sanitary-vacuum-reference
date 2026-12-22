@@ -1,0 +1,9 @@
+standard_name,connection_type,thread_profile,seal_geometry,key_distinction
+DIN 11851,Sanitary threaded union,DIN 405 Rd (round thread),Conical male/liner seat with D-profile or molded seal,Standard European hygienic round-thread union; do not confuse with DIN 32676 clamp
+DIN 32676 (2025-09),Sanitary Tri-Clamp,None (clamped 20 deg bevel),Grooved ferrule with beaded elastomer gasket,Covers Tube Series A (DIN 11866 A) / B (ISO 1127) / C (ASME BPE); Series B is active not obsolete
+DIN 11864-2,Aseptic flange connection,Bolted flange,O-ring seated in precision stepped groove,Flush dead-leg-free aseptic flange (distinct from DIN 11851 union)
+SMS 1145,Sanitary threaded union,DIN 405 Rd (round thread),Flat face with square-section L-ring/flat gasket,Shorter thread pitch/dimensions than DIN 11851; flat seal geometry
+RJT (BS 4825-5),Sanitary threaded union,Whitworth coarse (NOT ACME),Bull-nose liner with O-ring gasket,Common in UK/Oceania; distinct from BSM stepped seal
+BSM (BS 4825-5),Sanitary threaded union,Whitworth coarse (NOT ACME),Stepped liner with stepped CIP gasket,Shares Whitworth nut thread with RJT but sealing liner and gasket differ
+Flat-Face CIP,Sanitary threaded union,Whitworth / dedicated nut,Flush flat-to-flat CIP seal,Independent flat-face design (not a BSM variant)
+IDF (ISO 2853),Sanitary threaded union,ISO 2853 ACME trapezoidal thread,Flush T-shaped CIP seal ring,ACME thread; incompatible with DIN 405 Rd and Whitworth nuts

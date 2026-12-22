@@ -1,0 +1,18 @@
+flange_series,nominal_size,flange_od_mm,fastening_method,seal_mechanism,critical_note
+KF / NW,KF10,30.0,Single-pin hinged clamp (15 deg bevel),Centering ring + O-ring (FKM/EPDM),Shares 30.0 mm OD with KF16; never mix with 20 deg sanitary Tri-Clamp
+KF / NW,KF16,30.0,Single-pin hinged clamp (15 deg bevel),Centering ring + O-ring (FKM/EPDM),Shares 30.0 mm OD with KF10
+KF / NW,KF25,40.0,Single-pin hinged clamp (15 deg bevel),Centering ring + O-ring (FKM/EPDM),Verify weld-end tube OD: EU 28.0 mm vs US 25.4 mm
+KF / NW,KF40,55.0,Single-pin hinged clamp (15 deg bevel),Centering ring + O-ring (FKM/EPDM),Common foreline / roughing port size
+KF / NW,KF50,75.0,Single-pin hinged clamp (15 deg bevel),Centering ring + O-ring (FKM/EPDM),Largest standard KF quick-flange size
+ISO-K,ISO 63,95.0,4x Double claw clamps (M8, cross-tighten),Centering ring + O-ring (FKM/EPDM),Rotatable clamp groove; mates with ISO-F via single claw clamps
+ISO-F,ISO 63,130.0,4x Through bolts (M8, cross-tighten),Centering ring + O-ring (FKM/EPDM),Fixed bolt circle; higher mechanical rigidity
+ISO-K,ISO 100,130.0,8x Double claw clamps (M8, cross-tighten),Centering ring + O-ring (FKM/EPDM),Rotatable clamp groove
+ISO-F,ISO 100,165.0,8x Through bolts (M8, cross-tighten),Centering ring + O-ring (FKM/EPDM),Fixed 8x 9 mm bolt holes
+ISO-K,ISO 160,180.0,8x Double claw clamps (M10, cross-tighten),Centering ring + O-ring (FKM/EPDM),Rotatable clamp groove
+ISO-F,ISO 160,225.0,8x Through bolts (M10, cross-tighten),Centering ring + O-ring (FKM/EPDM),Fixed 8x 11 mm bolt holes
+ISO-K,ISO 200,240.0,12x Double claw clamps (M10, cross-tighten),Centering ring + O-ring (FKM/EPDM),Rotatable clamp groove
+ISO-F,ISO 200,285.0,12x Through bolts (M10, cross-tighten),Centering ring + O-ring (FKM/EPDM),Fixed 12x 11 mm bolt holes
+CF ConFlat,CF16 (DN16),34.0,6x Bolts (M4),Knife-edge + OFHC copper gasket,UHV metal seal (separate system from KF/ISO)
+CF ConFlat,CF40 (DN40),70.0,6x Bolts (M6),Knife-edge + OFHC copper gasket,UHV metal seal
+CF ConFlat,CF63 (DN63),114.0,8x Bolts (M8),Knife-edge + OFHC copper gasket,UHV metal seal
+CF ConFlat,CF100 (DN100),152.0,16x Bolts (M8),Knife-edge + OFHC copper gasket,UHV metal seal
